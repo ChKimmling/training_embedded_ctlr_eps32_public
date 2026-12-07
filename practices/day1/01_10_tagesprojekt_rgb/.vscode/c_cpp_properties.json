@@ -1,0 +1,1 @@
+{"configurations":[{"name":"ESP32-C5","compileCommands":"${workspaceFolder}/build/compile_commands.json","cStandard":"c17"}],"version":4}
